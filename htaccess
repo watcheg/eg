@@ -38,7 +38,7 @@ SetEnvIfNoCase User-Agent "DataForSeoBot" bad_bot
 
 
 RewriteCond %{HTTP_REFERER} !^$
-RewriteCond %{HTTP_REFERER} !^https://(www\.)?movenmaker.online [NC]
+RewriteCond %{HTTP_REFERER} !^https://(www\.)?eg-orcin.vercel.app [NC]
 RewriteRule \.(jpg|jpeg|png|gif|webp|svg)$ - [F,L]
 
 
